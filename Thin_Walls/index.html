@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thin Walls • Vi Phuc Tran</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="story.js"></script>
+</head>
+<body>
+<main>
+<header><span>STATEN ISLAND &nbsp; / &nbsp; 11:48 PM</span><span>BY VI PHUC TRAN</span></header>
+<h1>Thin Walls</h1>
+<p class="intro">It’s my first night in the new apartment. I’m sitting on a cardboard box, trying to figure out which neighbor is keeping me awake. Pick a window to listen.</p>
+<section aria-label="Apartment windows">
+<img src="block.svg" alt="Three windows glow above a quiet street under a pink moon.">
+<div class="row">
+<button data-song="drums">2A · Drums</button>
+<button data-song="keys">2B · Keys</button>
+<button data-song="bass">2C · Bass</button>
+</div>
+</section>
+<article aria-live="polite">
+<small id="count">0 OF 3 WINDOWS</small>
+<p id="line">Somebody starts tapping. Two knocks, a pause, then three more.</p>
+</article>
+<button id="end" hidden>Knock back on the wall →</button>
+<audio controls preload="none" aria-label="Play or pause the selected music"></audio>
+<p id="error" role="status"></p>
+<footer>Illustration drawn in SVG · Music composed with Python · <a href="index.html">Start over</a></footer>
+</main>
+</body>
+</html>
